@@ -1,11 +1,14 @@
+import { APIExerciseComponent } from './pages/API-Exercise/api-exercise.componet';
 import { CounterPageComponent } from './pages/Counter-page/counter-page.component';
 import { Routes } from '@angular/router';
 import { HeroPageComponent } from './pages/hero/hero-page.component';
 import { DragonBallPageComponent } from './pages/dragonball/dragonball-page.component';
+import { DragonBallSuperPageComponent } from './pages/dragonball-super/dragonball-super-page.component';
 
 export const routes: Routes = [
   { path: '', component: CounterPageComponent },
   { path: 'hero', component: HeroPageComponent },
   { path: 'dragonball', component: DragonBallPageComponent },
+  { path: 'dragonball-super', component: DragonBallSuperPageComponent },
   { path: '**', redirectTo: '' },
 ];
